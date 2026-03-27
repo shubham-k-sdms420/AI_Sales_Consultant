@@ -6,8 +6,24 @@
       "exports": [
         "ToxicLanguage"
       ],
-      "installed_at": "2026-03-23T11:00:46.439170+00:00",
+      "installed_at": "2026-03-27T08:55:18.872855+00:00",
       "package_name": "guardrails-grhub-toxic-language"
+    },
+    "guardrails/competitor_check": {
+      "import_path": "guardrails_grhub_competitor_check",
+      "exports": [
+        "CompetitorCheck"
+      ],
+      "installed_at": "2026-03-27T08:56:31.855800+00:00",
+      "package_name": "guardrails-grhub-competitor-check"
+    },
+    "guardrails/detect_jailbreak": {
+      "import_path": "guardrails_grhub_detect_jailbreak",
+      "exports": [
+        "DetectJailbreak"
+      ],
+      "installed_at": "2026-03-27T08:56:00.973695+00:00",
+      "package_name": "guardrails-grhub-detect-jailbreak"
     }
   }
 }
